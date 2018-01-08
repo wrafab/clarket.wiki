@@ -1,0 +1,1 @@
+My name is Trent E CLarke. I hail from THE Hudson Ohio. I am currently enrolled in this class because I enjoy learning how to use the various machines in the WIC. To be honest, the website is the worst part of the class, but using the powertools and printers is fun. 
