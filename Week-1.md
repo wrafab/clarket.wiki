@@ -1,1 +1,1 @@
-rotation 1 - This Unit was focused on electronics
+rotation 1 - This Unit was focused on electronics. We followed a manual on how to construct different electronic components using bread boards. 
