@@ -1,1 +1,1 @@
-rotation 2
+rotation 2 - Week two we explored the world of Arduino
